@@ -1,0 +1,6 @@
+{
+  "name": "Mopio DJ",
+  "description": "Virtual DJ real-time dual-deck audio mixer with vocal/instrument stem faders and YouTube video streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

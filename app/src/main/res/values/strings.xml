@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Mopio DJ</string>
+    <string name="brand_subtitle">MOPIO HITZ 350 STUDIO</string>
+    <string name="deck_a_label">DECK A</string>
+    <string name="deck_b_label">DECK B</string>
+    <string name="mixer_label">MIXER &amp; STEMS</string>
+    <string name="crossfader_label">CROSSFADER</string>
+    <string name="master_label">MASTER</string>
+    <string name="vocal_fader_label">VOCAL</string>
+    <string name="inst_fader_label">INSTRUMEN</string>
+    <string name="vocal_kill_label">KILL VOCAL</string>
+    <string name="acapella_label">VOCAL ONLY</string>
+    <string name="load_audio_file">Pilih File Audio</string>
+    <string name="load_youtube_stream">Muat YouTube</string>
+    <string name="browse_youtube">Cari Video YouTube</string>
+    <string name="youtube_url_hint">Tempel link atau ID video YouTube…</string>
+    <string name="library_title">Pustaka Lagu &amp; Stream</string>
+    <string name="youtube_browser_title">YouTube Stream Browser</string>
+    <string name="sync_bpm">SYNC</string>
+    <string name="cue_label">CUE</string>
+    <string name="play_pause_desc">Putar atau jeda deck</string>
+    <string name="logo_desc">Logo Mopio Hitz 350</string>
+    <string name="no_track_loaded">Belum ada lagu — pilih dari Pustaka atau YouTube</string>
+    <string name="popup_button_label">POP-UP</string>
+    <string name="popup_permission_title">Aktifkan Pop-Up Di Atas Aplikasi</string>
+    <string name="popup_permission_body">Izinkan Mopio DJ tampil di atas aplikasi lain agar mini konsol DJ, kontrol vokal/instrumen, dan crossfader tetap mengambang saat Anda membuka aplikasi lain.</string>
+    <string name="popup_permission_grant">Buka Pengaturan Izin</string>
+    <string name="popup_permission_cancel">Batal</string>
+    <string name="popup_notif_channel">Mopio DJ Playback</string>
+    <string name="popup_notif_title">Mopio DJ Pop-Up Aktif</string>
+    <string name="popup_notif_text">Kontrol mixing, vokal &amp; instrumen mengambang di atas aplikasi.</string>
+</resources>
